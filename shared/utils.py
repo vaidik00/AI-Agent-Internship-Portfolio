@@ -1,32 +1,13 @@
 """Common UI and formatting utilities for Streamlit apps."""
 
-import streamlit as st
+from shared.ui_system import apply_design_system, render_studio_sidebar
 from shared.config import Config
+import streamlit as st
 
 
 def apply_common_styles() -> None:
-    """Apply consistent minimal SaaS dashboard CSS across all four Streamlit apps."""
-    st.markdown(
-        """
-        <style>
-        .block-container {
-            padding-top: 2rem;
-            padding-bottom: 2rem;
-            max-width: 1200px;
-        }
-        .stMetric {
-            background-color: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-            padding: 12px 16px;
-        }
-        div[data-testid="stSidebar"] {
-            background-color: #f8fafc;
-        }
-        </style>
-        """,
-        unsafe_allow_html=True,
-    )
+    """Apply the unified dark SaaS design system across all Streamlit apps."""
+    apply_design_system()
 
 
 def render_api_key_status() -> bool:
@@ -39,3 +20,6 @@ def render_api_key_status() -> bool:
         "Copy `.env.example` to `.env` and set `GEMINI_API_KEY` to enable AI features."
     )
     return False
+
+
+__all__ = ["apply_common_styles", "render_api_key_status", "render_studio_sidebar"]
