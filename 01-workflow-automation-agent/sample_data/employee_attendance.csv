@@ -1,0 +1,36 @@
+Employee ID,Employee Name,Department,Attendance Percentage
+EMP001,Aarav Sharma,Engineering,94.5
+EMP002,Priya Patel,Engineering,88.0
+EMP003,Rohan Verma,Product,71.2
+EMP004,Sneha Iyer,Design,96.0
+EMP005,Vikram Singh,Sales,64.5
+EMP006,Ananya Nair,HR,91.0
+EMP007,Karan Mehta,Engineering,82.5
+EMP008,Divya Krishnan,Marketing,73.0
+EMP009,Arjun Reddy,Finance,95.0
+EMP010,Meera Joshi,Operations,89.5
+EMP011,Siddharth Rao,Engineering,68.0
+EMP012,Neha Gupta,Sales,92.0
+EMP013,,Engineering,85.0
+EMP014,Rahul Desai,Product,105.0
+,Kavita Menon,HR,90.0
+EMP016,Aditya Kulkarni,Marketing,-4.0
+EMP017,Pooja Bansal,Finance,78.5
+EMP018,Nikhil Tiwari,Operations,74.9
+EMP019,Riya Chatterjee,Engineering,93.0
+EMP020,Manish Malhotra,Sales,55.0
+EMP002,Priya Patel,Engineering,88.0
+EMP022,Tanvi Saxena,Design,87.0
+EMP023,Gaurav Kapoor,Engineering,91.5
+EMP024,Shreya Bose,HR,69.5
+EMP025,Deepak Yadav,Operations,84.0
+EMP026,Ishita Roy,Marketing,97.0
+EMP027,Varun Khanna,Finance,72.0
+EMP028,Nandini Pillai,Product,86.5
+EMP029,Suresh Raina,Sales,abc
+EMP030,Komal Arora,Engineering,90.0
+EMP031,Harsh Vardhan,Design,61.0
+EMP032,Swati Mishra,HR,88.5
+EMP033,Rajesh Kumar,Operations,75.0
+EMP034,ankita Sen,Marketing,94.0
+EMP035,Pranav Hegde,Finance,79.0
